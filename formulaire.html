@@ -1,0 +1,98 @@
+<!-- Ayoub EL MOUMEN 1SIOB -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body bgcolor="beige">
+    <h1>Formulaire d'inscription</h1>
+    <form>
+        <table>
+            <tr>
+                <td><label for="Ps">Pseudo*</label></td>
+                <td><input type="text" id="Ps" name="Ps" placeholder="Tapez..." maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="Mdp">Mot de passe</label></td>
+                <td><input type="password" id="Mdp" name="Mdp" maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="Pr">Prénom</label></td>
+                <td><input type="text" id="Pr" name="Pr" maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" id="email" name="email" maxlength="14"></input></input></td>
+            </tr>
+            <tr>
+                <td><label for="A">Avatar</label></td>
+                <td><input type="file" id="A" name="A"></input></input></td>
+            </tr>
+            <tr>
+                <td><label for="Pa">Pays</label></td>
+                <td><select>
+                    <option>France</option>
+                    <option>Espagne</option>
+                    <option>Irak</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="F">Quels sont vos fruits prévérés ?</label></td>
+                <td><input type="checkbox" id="F1" name="F1">Orange
+                <input type="checkbox" id="F2" name="F2">Fraise
+                <input type="checkbox" id="F3" name="F3">Poire</td>
+            </tr>
+            <tr>
+                <td><label for="H">Civilité</label></td>
+                
+                <td>Homme<input type="radio" id="H" name="drone" value="H">Femme<input type="radio" id="F" name="drone" value="F"></td>
+            </tr>
+            <tr>
+                <td><label for="V">Ville</label></td>
+                <td><input type="text" id="V" name="V" maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="C">Code postal</label></td>
+                <td><input type="text" id="C" name="C" maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="A">Adresse</label></td>
+                <td><textarea rows="5" cols="50" maxlength="50"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="Da">Date de naissance</label></td>
+                <td><input type="date" id="Da" name="Da"></input></td>
+            </tr>
+            <tr>
+                <td><label for="J">Jauge</label></td>
+                <td><input type="range" id="J" name="J"></input></td>
+            </tr>
+            <tr>
+                <td><label for="T">Telephone</label></td>
+                <td><input type="text" id="T" name="T" maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="R">Recherche</label></td>
+                <td><input type="text" id="R" name="R" maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="U">Url</label></td>
+                <td><input type="url" id="U" name="U" maxlength="14"></input></td>
+            </tr>
+            <tr>
+                <td><label for="Co">Couleur</label></td>
+                <td><input type="color" id="Co" name="Co"></input></td>
+            </tr>
+        </table>
+        
+        <br><input type="submit" value="Valider">
+    </form>
+
+    <br><a href="index.html">Retour au sommaire</a>
+    
+</body>
+
+</html>
